@@ -13,14 +13,15 @@ picture { position: absolute; inset: 0; }
 section::after { content: ""; position: absolute; inset: 55% 0 0; background: linear-gradient(to bottom, transparent, var(--sombra) 85%); }
 .chicks { --sombra: #160a2ee6; --cor: #d4226e; --letra: #fff; }
 .destiny { --sombra: #120a08e6; --cor: #f2e0b0; --letra: #1a100a; }
-.rev0 { --sombra: #180a2ee6; --cor: #ffd266; --letra: #1d0a33; }
+.revolution { --sombra: #180a2ee6; --cor: #c9ccd6; --letra: #1d0a33; }
 .chicks .fundo { object-position: 50% 30%; }
-.rev0 .fundo { object-position: 50% 100%; }
+.revolution .fundo { object-position: 50% 100%; }
+.revolution::before { content: ""; position: absolute; z-index: 1; inset: 0 0 62%; background: linear-gradient(to bottom, #180a2eb3 55%, transparent); }
 
 h1, h2, .botoes { position: relative; z-index: 1; }
 h1, h2 { height: clamp(96px, 15vh, 150px); display: flex; align-items: center; justify-content: center; }
 h1 img, h2 img { width: auto; height: auto; max-height: 100%; filter: drop-shadow(0 3px 10px #0009); }
-.destiny h2 { height: clamp(140px, 23vh, 220px); }
+.destiny h2, .revolution h2 { height: clamp(140px, 23vh, 220px); }
 
 .botoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; width: 100%; }
 .botao { flex: 1 1 150px; max-width: 220px; min-height: 60px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 8px 14px; border: 2px solid var(--cor); border-radius: 6px; background: var(--cor); color: var(--letra); font-size: 21px; font-weight: 800; line-height: 1.1; text-align: center; text-decoration: none; }
@@ -39,9 +40,9 @@ footer a:hover { color: var(--texto); }
   section::after { inset: 0 35% 0 0; background: linear-gradient(to right, var(--sombra) 25%, transparent); }
   .chicks .fundo { object-position: 100% 12%; }
   .destiny .fundo { object-position: 100% 60%; }
-  .rev0 .fundo { object-position: 100% 100%; }
-  h1, h2, .destiny h2 { height: auto; width: min(44vw, 230px); }
-  .rev0 h2 { width: min(36vw, 180px); }
+  .revolution .fundo { object-position: 100% 100%; }
+  .revolution::before { content: none; }
+  h1, h2, .destiny h2, .revolution h2 { height: auto; width: min(44vw, 230px); }
   h1 img, h2 img { width: 100%; }
   .botoes { flex-direction: column; flex-wrap: nowrap; gap: 8px; width: min(42vw, 210px); }
   .botao, .destiny .botao { flex: none; width: 100%; max-width: none; min-height: 48px; padding: 4px 8px; font-size: 18px; }
