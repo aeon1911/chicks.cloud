@@ -2,98 +2,79 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AeonBR, estúdio de jogos</title>
-<meta name="description" content="AeonBR é um estúdio independente brasileiro de jogos para celular: BYTHOS, CHICKS, CHICKS: Rev0, Demiurge Fall e The Light in The Dark.">
-<meta property="og:title" content="AeonBR, estúdio de jogos">
-<meta property="og:description" content="Estúdio independente brasileiro de jogos para celular.">
-<meta property="og:image" content="https://chicks.cloud/arte/topo.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CHICKS</title>
+<meta name="description" content="CHICKS, CHICKS: Another Destiny e CHICKS: Rev0. Escolha o jogo e jogue no celular ou no navegador.">
+<meta property="og:title" content="CHICKS">
+<meta property="og:description" content="CHICKS, CHICKS: Another Destiny e CHICKS: Rev0. Escolha o jogo.">
+<meta property="og:image" content="https://chicks.cloud/arte/capa.jpg">
+<meta property="og:url" content="https://chicks.cloud/">
+<meta name="theme-color" content="#0e0716">
 <link rel="canonical" href="https://chicks.cloud/">
 <link rel="icon" href="arte/icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;700&family=Jacquard+24&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;800&display=swap">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 
-<header class="topo">
-  <nav class="faixa" aria-label="Principal">
-    <a href="#jogos">Jogos</a>
-    <a href="#estudio">Estúdio</a>
-    <a href="#contato">Contato</a>
-  </nav>
-  <div class="faixa titulo">
-    <h1>AeonBR</h1>
-    <p>Estúdio independente brasileiro de jogos para celular.</p>
-  </div>
-</header>
-
+<!-- Botão que ainda não abre nada é <span class="botao espera">, com "em breve".
+     No dia em que o destino existir, vira <a class="botao" href="..."> sem o <small>:
+       CHICKS       https://play.google.com/store/apps/details?id=com.aeon1911.chicks
+       CHICKS: Rev0 https://play.google.com/store/apps/details?id=com.aeon1911.chicksrev0
+       Another Destiny  o jogo de navegador, com <a class="botao" href="..." data-en="Play now">Jogue agora</a> -->
 <main>
-<section id="jogos" class="faixa">
-  <h2>Nossos jogos</h2>
-  <p class="nota">Todos para Android, em breve no Google Play.</p>
-
-  <div class="jogos">
-    <article class="grande">
-      <img class="pixel" src="arte/bythos.png" width="196" height="96" alt="As três pilotas de BYTHOS em pixel art, com um planeta azul ao fundo">
-      <h3>BYTHOS</h3>
-      <p>Bullet heaven vertical com RPG e fazenda, em pixel art. Três pilotas saem da última ilha de terra para caçar os arcontes e reconstruir o mundo.</p>
-      <p class="links"><a href="https://aeon1911.github.io/privacidade.html">Privacidade</a></p>
-    </article>
-
-    <article class="grande">
-      <img src="arte/chicks.webp" width="1100" height="538" alt="Logotipo de CHICKS no salão do Observatório do Pacto">
-      <h3>CHICKS: Pact of Nyxara <span class="idade">18+</span></h3>
-      <p>RPG idle com 67 heroínas em arte anime. Monte um time de cinco, veja a batalha automática em 3D e jogue também cartas e puzzle.</p>
-      <p class="links"><a href="https://aeon1911.github.io/chicks/privacidade.html">Privacidade</a> <a href="https://aeon1911.github.io/chicks/termos.html">Termos</a> <a href="https://aeon1911.github.io/chicks/exclusao-de-conta.html">Excluir conta</a></p>
-    </article>
-
-    <article>
-      <img class="pixel" src="arte/rev0.png" width="458" height="224" alt="Catedral gótica em ruínas sob a lua rosa, em pixel art">
-      <h3>CHICKS: Rev0 <span class="idade">18+</span></h3>
-      <p>RPG de plataforma gótico em pixel art, com 30 mapas, heroínas, pets e chefes.</p>
-      <p class="links"><a href="https://aeon1911.github.io/chicks-rev0/privacidade.html">Privacidade</a> <a href="https://aeon1911.github.io/chicks-rev0/termos.html">Termos</a> <a href="https://aeon1911.github.io/chicks-rev0/exclusao-de-conta.html">Excluir conta</a></p>
-    </article>
-
-    <article>
-      <img src="arte/demiurge.webp" width="1024" height="500" alt="Logotipo de Demiurge Fall, com caveiras e um olho dourado">
-      <h3>Demiurge Fall <span class="idade">18+</span></h3>
-      <p>FPS de fantasia sombria no espírito dos clássicos: 32 mapas, segredos e um Arconte no fim de cada esfera.</p>
-      <p class="links"><a href="https://aeon1911.github.io/demiurgefall/privacidade.html">Privacidade</a> <a href="https://aeon1911.github.io/demiurgefall/termos.html">Termos</a></p>
-    </article>
-
-    <article>
-      <img src="arte/light.webp" width="1024" height="500" alt="The Light in The Dark, uma luz acesa no escuro">
-      <h3>The Light in The Dark</h3>
-      <p>RPG de caçada em horda para jogar sozinho e sem internet. Limpe a área, refine o equipamento e conquiste as asas.</p>
-      <p class="links"><a href="https://aeon1911.github.io/thelightinthedark/privacidade.html">Privacidade</a></p>
-    </article>
-  </div>
-</section>
-
-<section id="estudio" class="estudio">
-  <div class="faixa colunas">
-    <div>
-      <h2>O estúdio</h2>
-      <p>A AeonBR cria e publica jogos próprios no Brasil. Cada um tem o seu gênero, mas todos vêm do mesmo gosto: fantasia sombria, combate que recompensa quem insiste e muita coisa para descobrir.</p>
+  <section class="chicks">
+    <picture>
+      <source media="(max-width: 760px)" srcset="arte/chicks-largo.webp" width="1040" height="700">
+      <img class="fundo" src="arte/chicks-alto.webp" width="941" height="1672" alt="">
+    </picture>
+    <h1><img src="arte/chicks-logo.webp" width="720" height="238" alt="CHICKS"></h1>
+    <div class="botoes">
+      <span class="botao espera">Google Play <small data-en="coming soon">em breve</small></span>
+      <span class="botao espera">App Store <small data-en="coming soon">em breve</small></span>
     </div>
-    <div lang="en">
-      <h2>In English</h2>
-      <p>AeonBR is an independent game studio from Brazil. We make and publish our own mobile games, from pixel-art action to idle RPGs. All of them are coming soon to Google Play.</p>
-    </div>
-  </div>
-</section>
+  </section>
 
-<section id="contato" class="contato">
-  <div class="faixa">
-    <h2>Fale com a gente</h2>
-    <p>Suporte, dúvidas sobre compras, privacidade ou imprensa.</p>
-    <p><a class="email" href="mailto:contato@chicks.cloud">contato@chicks.cloud</a></p>
-  </div>
-</section>
+  <section class="destiny">
+    <picture>
+      <source media="(max-width: 760px)" srcset="arte/destiny-largo.webp" width="1040" height="700">
+      <img class="fundo pixel" src="arte/destiny-alto.webp" width="840" height="1500" alt="">
+    </picture>
+    <h2><img src="arte/destiny-logo.webp" width="1440" height="450" alt="CHICKS: Another Destiny"></h2>
+    <div class="botoes">
+      <span class="botao espera"><span data-en="In your browser">No navegador</span> <small data-en="coming soon">em breve</small></span>
+    </div>
+  </section>
+
+  <section class="rev0">
+    <picture>
+      <source media="(max-width: 760px)" srcset="arte/rev0-largo.webp" width="840" height="564">
+      <img class="fundo pixel" src="arte/rev0-alto.webp" width="744" height="1320" alt="">
+    </picture>
+    <h2><img src="arte/rev0-logo.webp" width="636" height="281" alt="CHICKS: Rev0"></h2>
+    <div class="botoes">
+      <span class="botao espera">Google Play <small data-en="coming soon">em breve</small></span>
+      <span class="botao espera">App Store <small data-en="coming soon">em breve</small></span>
+    </div>
+  </section>
 </main>
 
-<footer class="faixa">© 2026 AeonBR · Brasil</footer>
+<footer>
+  <p><span data-en="Contact">Contato</span>: <a href="mailto:contato@chicks.cloud">contato@chicks.cloud</a> <a href="https://www.instagram.com/chicksoficial/">Instagram</a></p>
+  <p>CHICKS: <a href="https://aeon1911.github.io/chicks/privacidade.html" data-en="Privacy">Privacidade</a> <a href="https://aeon1911.github.io/chicks/termos.html" data-en="Terms">Termos</a> <a href="https://aeon1911.github.io/chicks/exclusao-de-conta.html" data-en="Delete account">Excluir conta</a></p>
+  <p>Another Destiny: <a href="https://aeon1911.github.io/anotherdestiny/privacidade.html" data-en="Privacy">Privacidade</a></p>
+  <p>Rev0: <a href="https://aeon1911.github.io/chicks-rev0/privacidade.html" data-en="Privacy">Privacidade</a> <a href="https://aeon1911.github.io/chicks-rev0/termos.html" data-en="Terms">Termos</a> <a href="https://aeon1911.github.io/chicks-rev0/exclusao-de-conta.html" data-en="Delete account">Excluir conta</a></p>
+  <p><span data-en="For ages 18 and over.">Para maiores de 18 anos.</span> © 2026 AeonBR · Brasil</p>
+</footer>
+
+<script>
+  // Quem não usa o navegador em português vê os textos em inglês.
+  if (!/^pt/i.test(navigator.language)) {
+    document.documentElement.lang = "en";
+    for (const e of document.querySelectorAll("[data-en]")) e.textContent = e.dataset.en;
+  }
+</script>
 </body>
 </html>
