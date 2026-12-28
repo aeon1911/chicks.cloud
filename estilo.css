@@ -20,7 +20,7 @@ section::after { content: ""; position: absolute; inset: 55% 0 0; background: li
 h1, h2, .botoes { position: relative; z-index: 1; }
 h1, h2 { height: clamp(96px, 15vh, 150px); display: flex; align-items: center; justify-content: center; }
 h1 img, h2 img { width: auto; height: auto; max-height: 100%; filter: drop-shadow(0 3px 10px #0009); }
-.destiny h2 { height: clamp(110px, 17vh, 170px); }
+.destiny h2 { height: clamp(140px, 23vh, 220px); }
 
 .botoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; width: 100%; }
 .botao { flex: 1 1 150px; max-width: 220px; min-height: 60px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 8px 14px; border: 2px solid var(--cor); border-radius: 6px; background: var(--cor); color: var(--letra); font-size: 21px; font-weight: 800; line-height: 1.1; text-align: center; text-decoration: none; }
